@@ -243,3 +243,7 @@ MIT 许可证见 `LICENSE`，仅涵盖本项目原创代码与文档，不代表
 ## Glama
 
 Listed on [Glama MCP servers](https://glama.ai/mcp/servers/pesyou-droid/labor-supplier-risk-archive) — browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## Paid toolkit
+
+Need the applied layer? The [German Labour & Privacy Toolkit: AÜG + GDPR](https://www.agensi.io/skills/german-labour-privacy-toolkit-a-g-gdpr) on Agensi adds the full AÜG supplier audit playbook (formal review + anti-rehearsal sampling), GDPR enforcement patterns, and templates.

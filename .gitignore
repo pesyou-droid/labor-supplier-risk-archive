@@ -1,0 +1,12 @@
+# Real supplier data must never be committed to a public repo.
+# Keep your real ledger outside the repo (SUPPLIER_RISK_DATA_DIR) or
+# rename it so it matches one of these patterns.
+suppliers-real.csv
+suppliers.local.csv
+*.local.csv
+evidence/*
+!evidence/.gitkeep
+*.xlsx
+__pycache__/
+*.pyc
+.venv/

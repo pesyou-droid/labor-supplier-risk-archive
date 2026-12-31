@@ -1,0 +1,23 @@
+[
+  {
+    "id": "SUP-000",
+    "schema": "Company",
+    "properties": {
+      "name": [
+        "Beispiel Logistik GmbH（虚构样本）"
+      ],
+      "jurisdiction": [
+        "de"
+      ],
+      "registrationNumber": [
+        "HRB 000000（虚构）"
+      ],
+      "address": [
+        "Musterstraße 1, 00000 Beispielstadt（虚构）"
+      ],
+      "legalForm": [
+        "GmbH"
+      ]
+    }
+  }
+]

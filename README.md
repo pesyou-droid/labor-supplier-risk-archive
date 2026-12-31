@@ -1,5 +1,7 @@
 # Labor Supplier Risk Archive｜劳务供应商风险档案系统
 
+[![tests](https://github.com/pesyou-droid/labor-supplier-risk-archive/actions/workflows/tests.yml/badge.svg)](https://github.com/pesyou-droid/labor-supplier-risk-archive/actions/workflows/tests.yml)
+
 [English](#english) · [中文](#中文)
 
 ## English

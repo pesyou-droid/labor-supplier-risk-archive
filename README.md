@@ -239,3 +239,7 @@ MIT 许可证见 `LICENSE`，仅涵盖本项目原创代码与文档，不代表
 名录/机关内容的再许可。
 
 当前版本 0.1.0。欢迎通过 Issues 和 Pull Requests 贡献。
+
+## Glama
+
+Listed on [Glama MCP servers](https://glama.ai/mcp/servers/pesyou-droid/labor-supplier-risk-archive) — browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
